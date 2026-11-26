@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Formulario</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"> -->
+    <script src="script.js"></script>
+  </head>
+
+  <body onload="limiteFecha()" id="body__form">
+    <header>
+      <nav>
+        <ul id="menu">
+          <li class="menu__item"> <button class="menu__boton">Anteriores</button>
+            <ul class="submenu">
+              <li class="submenu__item"> <a class="submenu__link" href="index.html">Estructura</a> </li>
+              <li class="submenu__item"> <a class="submenu__link" href="tabla.html">Tabla</a> </li>
+            </ul>
+          </li>
+          <li class="menu__item"> <button class="menu__boton">Siguientes</button>
+            <ul class="submenu">
+              <li class="submenu__item"> <a class="submenu__link" href="video.html">6 y 7</a> </li>
+              <li class="submenu__item"> <a class="submenu__link" href="#">No está</a> </li>
+              <li class="submenu__item"> <a class="submenu__link" href="#">No existe</a> </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="video">
+        <video id="video" class="video__poster" poster="nombre.png" preload="auto"
+          autoplay muted loop playsinline>
+
+          <source src="video.webm" type="video/webm">
+          <source src="video.mp4" type="video/mp4">
+          Tu navegador no soporta el elemento de video.
+        </video>
+
+        <div class="overlay__texto">
+          <h1>Formulario</h1>
+        </div>
+        
+        <audio id="audio" loop preload="auto">
+          <source src="Conga!.mp3" type="audio/mpeg">
+        </audio>
+      </section>
+      <div class="overlay__controles">
+        <button type="button" class="overlay__boton" id="btn-pausa" onclick="alternarVideo()">Pausar</button>
+        <button type="button" class="overlay__boton" id="btn-sonido" onclick="alternarSonido()">Musica</button>
+        <label for="toggle-animations">
+        <input type="checkbox" id="enable-animations" onchange="enableAnimations()">
+          Animaciones
+        </label>
+      </div>
+      
+
+      <form id="frm" onsubmit="return validarPass()">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" required 
+        pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ]{3,10}"
+        title="Es solo el primer nombre, y no creo que sea 6 o X Æ A-Xii, así que más de 2 letras tiene"
+        placeholder="Tu primer nombre">
+
+        <label for="apellido">Apellido</label>
+        <input type="text" id="apellido" required 
+        pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ]{3,15}"
+        title="Es solo el primer apellido, y dudo que seas el Mago de Oz para tener uno de 2 caracteres"
+        placeholder="Tu primer apellido">
+
+        <label for="email">Correo Electrónico</label>
+        <!--si no hay un mínimo específico de caracteres en el email, le quito el {}, pero pos no c así ahí está porque hasta el día de hoy no conozco un caso tan anja-->
+        <input type="email" id="email" 
+        pattern="(?!\.)(?!.*\.\.)(?!.*\.@)[a-zA-Z0-9.]{6,30}@([a-zA-Z0-9]+\.)+[a-zA-Z]{2,}"
+        title="Debe de ser un correo válido"
+        required placeholder="ejemplo@email.com">
+
+        <label for="fecha">Fecha de Nacimiento</label>
+        <input type="date" id="fecha" required
+        title="Debe de ser una fecha válida. No se le ofrece servicios a menores de edad.">
+
+        <label for="cedula">Cédula</label>
+        <input type="text" id="cedula" required
+        pattern="\d{3}-\d{7}-\d"
+        title="Favor de seguir el formato: xxx-xxxxxxx-x"
+        placeholder="123-1234567-1">
+
+        <label for="rango">Nivel de algo, no se: (1-5)</label>
+        <div class="form__range">
+          <input type="range" id="rango" min="1" max="5" value="3"
+          onchange="actualizarNivel(this.value)">
+          <input type="text" class="form__range-nivel" 
+          id="nivel" disabled value="3">
+        </div>
+
+        <label for="phone">Teléfono</label>
+        <input type="tel" id="phone" required 
+        pattern="\(\d{3}\)\d{3}-\d{4}"
+        title="Favor de seguir el formato indicado: (xxx)xxx-xxxx"
+        placeholder="(809)555-0000">
+
+        <label for="pass">Contraseña</label><!--(?=.*[!@#$%^&*_+\-])(?=.*\d)(?=.*[A-Z]).{8,}"-->
+        <input type="password" id="pass" required
+        pattern="(?=.*[a-z]).{8,}"
+        title="La contraseña debe tener mínimo 8 caracteres, contener letras, mayúsculas, número y caracteres especial"
+        placeholder="Minimo 8 caracteres">
+
+        <label for="confPass">Confirmar Contraseña</label>
+        <input type="password" id="confPass" required 
+        placeholder="Repite tu contraseña">
+
+        <label class="form__checkbox">
+          <input type="checkbox" required
+          title="Debe de aceptar los terminos de servicio y politica de provacidad">
+          <span>Acepto los <a class="form__checkbox" href="#">Terminos de Servicio</a> y la <a class="form__checkbox" href="#">Politica de Privacidad</a></span>
+        </label>
+
+        <button type="submit">Crear Cuenta</button>
+      </form>
+    </main>
+  </body>
+
+</html>

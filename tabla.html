@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Tabla tablita :p</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"> -->
+  </head>
+
+  <body id="tabla__body">
+    <header>
+      <nav>
+        <ul id="menu">
+          <li class="menu__item"> <a class="menu__link" href="index.html">Anterior</a> </li>
+          <li class="menu__item"> <button class="menu__boton">Siguientes</button>
+            <ul class="submenu">
+              <li class="submenu__item"> <a class="submenu__link" href="login.html">Login</a> </li>
+              <li class="submenu__item"> <a class="submenu__link" href="video.html">6 y 7</a> </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <img id="svg" src="assets\sefaki-mark.svg" alt="user">
+    <img src="assets\relational-model.svg" alt="">
+    <svg >
+      <path d="assets\sefaki-mark.svg"/>
+    </svg>
+    
+
+    <main>
+      <h1>Horario de clases</h1>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+              <!--tr stands for table row-->
+            <tr>
+              <!--th stands for “table header-->
+              <th class="table__encabezado">hora</th>
+              <th class="table__encabezado">Lunes</th>
+              <th class="table__encabezado">Martes</th>
+              <th class="table__encabezado">Miércoles</th>
+              <th class="table__encabezado">Jueves</th>
+              <th class="table__encabezado">Viernes</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <!--td stands for dato ig, o celda, o algo-->
+              <td class="table__data table__data--hora">7:40 - 8:30</td>
+              <td class="table__data">Lengua Española</td>
+              <td class="table__data" colspan="2" rowspan="2">Inglés</td>
+              <td class="table__data" rowspan="3">Soluciones Web</td>
+              <td class="table__data table__data--capex" rowspan="10">Abuso laboral &lt;3</td>
+            </tr>
+
+            <tr>
+              <td class="table__data table__data--hora">8:30 - 9:20</td>
+              <td class="table__data">F.I.H.R</td>
+            </tr>
+
+            <tr>
+              <td class="table__data table__data--hora">9:20 - 10:10</td>
+              <td class="table__data">Educación Física</td>
+              <td class="table__data">Educación Artísitca</td>
+              <td class="table__data">IBEC</td>
+            </tr>
+
+            <tr>
+              <td class="table__data table__data--hora">10:10 - 10:40</td>
+              <td class="table__data" colspan="4">RECREOOOOOOOOOOOOOOOOO</td>
+            </tr>
+
+            <tr>
+              <td class="table__data table__data--hora">10:40 - 11:30</td>
+              <td rowspan="2" class="table__data">Emprendimiento</td>
+              <td class="table__data">Historia Dominicana</td>
+              <td rowspan="2" class="table__data">Soluciones Web</td>
+              <td rowspan="3" class="table__data">Soluciones Web</td>
+            </tr>
+
+            <tr>
+              <td class="table__data table__data--hora">11:30 - 12:20</td>
+              <td class="table__data">Física</td>
+            </tr>
+
+            <tr>
+              <td class="table__data table__data--hora">12:20 - 13:10</td>
+              <td class="table__data">Matemática</td>
+              <td class="table__data">Implementación</td>
+              <td class="table__data">Historia Dominicana</td>
+            </tr>
+            <tr>
+              <td class="table__data table__data--hora">13:10 - 13:50</td>
+              <td class="table__data" colspan="4">RECREOOOOOOOOOOOOO</td>
+            </tr>
+            <tr>
+              <td class="table__data table__data--hora">13:50 - 14:35</td>
+              <td class="table__data" rowspan="2">Física</td>
+              <td class="table__data" rowspan="2">Matemática</td>
+              <td class="table__data" rowspan="2">Lengua Española</td>
+              <td class="table__data" rowspan="2">Implementación</td>
+            </tr>
+
+            <tr>
+              <td class="table__data table__data--hora">14:35 - 15:20</td>
+            </tr>
+          </tbody>
+
+          <tfoot>
+            <tr>
+              <td class="table__pie" colspan="6">Nos fuimos &gt;:D</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </main>
+  </body>
+</html>

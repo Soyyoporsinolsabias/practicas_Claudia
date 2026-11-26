@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Video</title>
+</head>
+
+
+
+<body>
+  <header>
+    <nav>
+      <ul id="menu">
+        <li class="menu__item"> <button class="menu__boton">Anteriores</button>
+          <ul class="submenu">
+            <li class="submenu__item"> <a class="submenu__link" href="index.html">Estructura</a> </li>
+            <li class="submenu__item"> <a class="submenu__link" href="tabla.html">Tabla</a> </li>
+          </ul>
+        </li>
+        <li class="menu__item"> <button class="menu__boton">Siguientes</button>
+          <ul class="submenu">
+            <li class="submenu__item"> <a class="submenu__link" href="video.html">6 y 7</a> </li>
+            <li class="submenu__item"> <a class="submenu__link" href="#">No está</a> </li>
+            <li class="submenu__item"> <a class="submenu__link" href="#">No existe</a> </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="overlay">
+    <video class="video" poster="nombre.png" preload="auto"
+      autoplay muted loop playsinline>
+
+      <source src="video.webm" type="video/webm">
+      <source src="video.mp4" type="video/mp4">
+      Tu navegador no soporta el elemento de video.
+    </video>
+  
+    <div class="overlay__texto">
+      <h1 class="overlay__texto-titulo">Hola</h1>
+      <p class="overlay__texto-parrafo">Adios</p>
+    </div>
+  </section>
+</body>
+</html>

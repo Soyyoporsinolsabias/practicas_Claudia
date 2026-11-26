@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estructura</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+
+  <body id="index__body">
+    <header>
+      <!--<img src="" alt="">-->
+      <!--Había una imagen para decorar el navegador-->
+      <nav>
+        <ul id="menu">
+          <!--Barra de navegación con hipervínculos--><!--la pagina anterior era: http://www.staggeringbeauty.com/-->
+          <li class="menu__item"> <a class="menu__link" href="https://pointerpointer.com/">ola</a> </li>
+          
+          <!--Menu anidado-->
+          <li class="menu__item"> <button class="menu__boton">adios</button>
+            <ul class="submenu">
+              <li class="submenu__item"> <a class="submenu__link" href="tabla.html">Tabla</a> </li>
+              <li class="submenu__item"> <a class="submenu__link" href="login.html">Login</a> </li>
+              <li class="submenu__item"> <a class="submenu__link" href="video.html">6 y 7</a> </li>
+            </ul>
+          </li>
+
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article id="inico">
+        <!--Sección de introducción a la pág-->
+        <h1>Título</h1>
+        <p>Parráfo</p>
+        <p>Otro parrafo más</p>
+        <p>Y pues los parrafos que se quieran</p>
+        <p>Cabe aclarar que esto es la "misma" estructura que la primera página web de 4to, pero le quite un monton de &lt;br&gt; que tenia y pos hay más cambios.</p>
+          <!--Me acabo de enterar de &lt; y &gt;-->
+      </article> <br>
+
+      <article id="medio">
+        <!--Sección de Flora en la pag original-->  
+        <h2>Subtítulo</h2>
+        <p>pos más texto y texto <em>fino</em>. <strong>Todas las partes con imágenes han sido alteradas.</strong></p>
+        <figure>
+          <img src="fotico" alt="Major Oak (Roble Mayor)">
+          <figcaption>Descripción de la mata de la foto</figcaption>
+        </figure>
+
+        <figure>
+          <img src="fotico" alt="Olmo Endemico">
+          <figcaption>Descripción de la mata de la foto</figcaption>
+        </figure>
+
+        <figure>
+          <img src="fotico" alt="Haya Común">
+          <figcaption>Descripción de la mata de la foto</figcaption>
+        </figure>
+      </article>
+
+      <article id="final">
+        <!--Sección de Fauna en la pag. original-->  
+        <h2>Subtítulo</h2>
+        <p>Contexto de animales</p>
+        <p>Pos hay muchas aves, y aquí no tan las fotos pero tan los names</p>
+        <figure>
+          <img src="fotico" alt="Ciervo Rojo">
+          <figcaption>Descripción del animal de la foto</figcaption>
+        </figure>
+
+        <figure>
+          <img src="fotico" alt="Cernícalo Vulgar">
+          <figcaption>Descripción del animal de la foto</figcaption>
+        </figure>
+
+        <figure>
+          <img src="fotico" alt="Carbonero Común">
+          <figcaption>Descripción del animal de la foto</figcaption>
+        </figure>
+      </article>  
+    </main>
+
+    <aside>
+      <!--El sidebar-->
+      <h2>titulo de sección</h2>
+      
+      <p>
+        <a href="#inico">Primera seccion</a>
+          <br>
+        <a href="#medio">Segunda seccion</a>
+          <br>
+        <a href="#final">Tercera seccion</a>
+      </p>
+
+      <h3>Subtitulo de seccion</h3>
+      <!--En la pag orginal era un video de flora y fauna del mismo pais-->
+      <iframe src="https://youtube.com/" title="nombre" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </aside>
+
+    <footer>
+      <p>jiji</p>
+      <audio autoplay loop>
+        <!--Había que poner un audio obligatorio así que eso había hecho-->
+        <source src="sounds" type="audio/mp3">
+          Un audio ahi porque era obligado
+      </audio>
+    </footer>
+  </body>
+</html>
